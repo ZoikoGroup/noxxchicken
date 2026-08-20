@@ -13,6 +13,13 @@
 # testing
 /coverage
 
+# review screenshots
+/preview
+
+# local browser profiles used for testing
+/.chrome-profile/
+/.chrome-profile2/
+
 # next.js
 /.next/
 /out/
